@@ -1,0 +1,14 @@
+# Auto-generated files
+config.json
+retry_log.txt
+button_images/
+__pycache__/
+
+# Python GUI tool (optional, not needed for JS injection method)
+auto_retry.py
+auto_retry_gui.py
+generate_button_img.py
+requirements.txt
+run.bat
+run_gui.bat
+capture.bat
